@@ -7,7 +7,7 @@ import { BlobServiceClient } from "@azure/storage-blob";
  *
  * @returns {string} fileString
  */
-async function useAzureFileUpload(file, containerName) {
+async function fileUpload(file, containerName) {
   try {
     let storageAccount = "<YOUR_STORAGE_ACCOUNT_NAME>";
     let sasToken = "<YOUR_SAS_TOKEN>";
@@ -37,4 +37,4 @@ async function useAzureFileUpload(file, containerName) {
   }
 }
 
-export { useAzureFileUpload };
+export { fileUpload };

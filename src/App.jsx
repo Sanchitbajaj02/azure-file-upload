@@ -1,5 +1,5 @@
 import { useState, useRef } from "react";
-import { useAzureFileUpload } from "./useAzureFileUpload";
+import { fileUpload } from "./useAzureFileUpload";
 
 // Filepond Plugin imports
 import { FilePond, registerPlugin } from "react-filepond";
@@ -27,7 +27,7 @@ function App() {
     e.preventDefault();
     const containerName = "resume";
 
-    const fileString = await useAzureFileUpload(pdfFile, containerName);
+    const fileString = await fileUpload(pdfFile, containerName);
     console.log("url string:", fileString);
   };
 
